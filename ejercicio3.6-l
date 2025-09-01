@@ -1,0 +1,10 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_6
+	Definir resultado,valorpi,r Como Real
+	valorpi<-3.1416
+	Escribir "inserta el valor de r:"
+	Leer r
+	resultado<-(4/3)*pi*r^3
+	Escribir "el resultado es",resultado
+FinAlgoritmo

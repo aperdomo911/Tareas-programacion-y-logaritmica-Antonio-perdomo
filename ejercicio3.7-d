@@ -1,0 +1,3 @@
+Algoritmo ejercicio3_7
+	Resultado <- (x ^ 2 + yy ^ 2) ^ (1 / 2)
+FinAlgoritmo

@@ -1,0 +1,4 @@
+Algoritmo ejercicio3_7
+	Resultado <- b ^ 2 - 4 * a * c
+
+FinAlgoritmo

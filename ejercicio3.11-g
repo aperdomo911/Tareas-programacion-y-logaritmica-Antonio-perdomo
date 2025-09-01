@@ -1,0 +1,9 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo Ejercicio3_11
+	Definir Resultado Como Entero
+	
+    Resultado <- trunc((12 + 3) / 2) * (8 - (5 + 1))
+	
+    Escribir "El resultado es: ", Resultado
+FinAlgoritmo

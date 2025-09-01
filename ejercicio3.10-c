@@ -1,0 +1,9 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_10
+	Definir Resultado Como Entero
+    
+    Resultado <- trunc(12 / 3)
+    
+    Escribir "El resultado es: ", Resultado
+FinAlgoritmo

@@ -1,0 +1,8 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_11
+	Definir Resultado Como Real
+	
+    Resultado <- trunc(815) + redon(815)
+    Escribir "El resultado es: ", Resultado	
+FinAlgoritmo

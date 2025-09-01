@@ -1,0 +1,8 @@
+Algoritmo ejercicio3_8
+	Definir A, B, C, Resultado Como Real
+    A <- 4
+    B <- 5
+    C <- 1
+    Resultado <- B * A - B / 2 / 4 * C
+    Escribir "El resultado es: ", Resultado
+FinAlgoritmo

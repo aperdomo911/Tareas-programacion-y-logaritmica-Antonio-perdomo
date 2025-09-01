@@ -1,0 +1,9 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_10
+	Definir Resultado Como Entero
+    
+    Resultado <- (7 * 10 - 50 mod 3) * 4 + 9
+    
+    Escribir "El resultado es: ", Resultado
+FinAlgoritmo

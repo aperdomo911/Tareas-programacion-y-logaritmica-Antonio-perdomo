@@ -1,0 +1,21 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_6
+	definir 	Resultado	Como Real
+	Definir a,b,c,d Como Real
+	Escribir "insertar valor de a"
+	Leer a
+	Escribir "insertar valor de b"
+	Leer b
+	Escribir "insertar valor de c"
+	Leer c
+	Escribir "insertar valor de d"
+	Leer d
+	Resultado<-(a+b)/(c-d)
+	si (c-d) =0 Entonces
+		Escribir "error:division 0 no permitida"
+	SiNo
+		Escribir "El resultado es:", Resultado	
+	FinSi
+	
+FinAlgoritmo

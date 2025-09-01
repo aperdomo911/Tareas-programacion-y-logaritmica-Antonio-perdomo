@@ -1,0 +1,18 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_6
+	Definir Resultado Como Real
+    Definir y1, y2, x1, x2 Como Real
+    
+    Escribir "insertar valor de y1"
+    Leer y1
+    Escribir "insertar valor de y2"
+    Leer y2
+    Escribir "insertar valor de x1"
+    Leer x1
+    Escribir "insertar valor de x2"
+    Leer x2
+    
+    Resultado <- (y2 - y1) / (x2 - x1)
+    Escribir "el resultado es:", Resultado
+FinAlgoritmo

@@ -1,0 +1,7 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_11
+	Definir Resultado Como Entero
+    Resultado <- (7 mod 5) mod 3
+    Escribir "El resultado es: ", Resultado	
+FinAlgoritmo

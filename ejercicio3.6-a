@@ -1,0 +1,9 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3
+	Definir A,B Como Entero
+	A=2
+	B=5
+	Resultado = 3 * A - 4 * B / A ^ 2
+	Escribir "El resultado es:", Resultado
+FinAlgoritmo

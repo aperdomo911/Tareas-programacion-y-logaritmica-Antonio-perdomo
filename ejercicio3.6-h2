@@ -1,0 +1,15 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_6
+	Definir	resultado,yy2,yy1,x2,x1 Como Real
+	Escribir "ingresa el valor de x1"
+	Leer x1
+	Escribir "ingresa el valor de x2"
+	leer x2
+	Escribir "ingresa el valor de y1"
+	Leer y1
+	Escribir "ingresa el valor de y2"
+	Leer y2
+	resultado<- (x2-x1)^2+(y2-y1)^2
+	Escribir "el resultado es:", resultado
+FinAlgoritmo

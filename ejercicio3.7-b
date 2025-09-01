@@ -1,0 +1,3 @@
+Algoritmo ejercicio3_7
+	Resultado <- 3 * x ^ 4 - 5 * x ^ 3 + 12 * x - 17
+FinAlgoritmo

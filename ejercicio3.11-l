@@ -1,0 +1,5 @@
+Algoritmo ejercicio3.11-l
+	Definir resultado Como Entero
+    resultado <- 7 mod 5 mod 3
+    Escribir "Resultado: ", resultado
+FinAlgoritmo

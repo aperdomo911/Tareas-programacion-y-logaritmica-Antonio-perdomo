@@ -1,0 +1,20 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_6
+	Definir Resultado Como Real
+	Definir a,b,c Como Real
+	Escribir"insertar primer numero"
+	Leer a
+	Escribir "insertar segundo numero"
+	Leer b
+	Escribir "insertar tercer numero"
+	Leer c
+	si	rc(b^2)-(4*a*c) < 0
+	Escribir  "error: la raiz seria negativa"
+SiNo
+	Resultado <- rc(b^2-4*a*c)
+	Escribir "El resultado es:", Resultado
+FinSi
+
+
+FinAlgoritmo

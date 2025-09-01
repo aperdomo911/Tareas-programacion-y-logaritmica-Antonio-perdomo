@@ -1,0 +1,15 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_9
+Definir A, B, C, Resultado Como Real
+	
+	A <- 2
+	B <- 3
+	C <- 2
+	
+Resultado <- A ^ B ^ C
+
+Escribir "El resultado es: ", Resultado
+FinAlgoritmo
+
+

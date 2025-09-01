@@ -1,0 +1,10 @@
+//Antonio Julian Perdomo Peralta
+//ingenieria en TI. 00607974
+Algoritmo ejercicio3_11
+	Definir Resultado Como Real
+	
+    Resultado <- ( raiz(4) )^2
+	
+    Escribir "El resultado es: ", Resultado
+
+FinAlgoritmo
